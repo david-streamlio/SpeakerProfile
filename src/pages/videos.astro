@@ -10,7 +10,13 @@ const byDate = <T extends { data: { date?: Date } }>(a: T, b: T) =>
 
 const all = await getCollection("videos");
 const shorts = all.filter((v) => v.data.kind === "short").sort(byDate);
-const videos = all.filter((v) => v.data.kind !== "short").sort(byDate);
+// Cards with a thumbnail are tall and cards without are short, so the two are
+// grouped: mixing them in one row leaves holes in the grid.
+const hasThumb = (v: (typeof all)[number]) => (youtubeThumb(v.data.url) ? 0 : 1);
+const videos = all
+  .filter((v) => v.data.kind !== "short")
+  .sort(byDate)
+  .sort((a, b) => hasThumb(a) - hasThumb(b));
 const podcasts = await getCollection("podcasts");
 
 const isoDay = (d: Date) => d.toISOString().slice(0, 10);

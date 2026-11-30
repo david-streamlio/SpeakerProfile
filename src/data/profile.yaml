@@ -1,8 +1,8 @@
 name: David Kjerrumgaard
-title: Developer Advocate
+title: Senior Technical Advocate
 company:
-  name: StreamNative
-  url: https://streamnative.io/people/david
+  name: Datadog
+  url: https://www.datadoghq.com/
 tagline: >-
   Globally recognized expert in real-time data, messaging systems, and Big Data
   technologies.
@@ -51,14 +51,14 @@ topics:
 # DRAFT — written from the facts on this site; review before publishing.
 speakerBio:
   short: >-
-    David Kjerrumgaard is a Developer Advocate at StreamNative and a committer on
-    Apache Pulsar. He is the author of "Pulsar in Action" (Manning) and co-author
+    David Kjerrumgaard is a Senior Technical Advocate at Datadog and a committer
+    on Apache Pulsar. He is the author of "Pulsar in Action" (Manning) and co-author
     of "Practical Hive" (Apress). David has spoken at more than 30 conferences,
     including Current, Berlin Buzzwords, NDC London and Community Over Code, on
     event-driven architecture, streaming at scale and real-time data for AI.
   long:
     - >-
-      David Kjerrumgaard is a Developer Advocate at StreamNative and has been a
+      David Kjerrumgaard is a Senior Technical Advocate at Datadog and has been a
       committer on the Apache Pulsar project for seven years. He works with
       engineering teams designing streaming systems that react in milliseconds.
     - >-
